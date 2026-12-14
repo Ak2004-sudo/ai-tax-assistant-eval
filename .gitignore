@@ -1,0 +1,5 @@
+gemini_key.txt
+__pycache__/
+chatgpt_questions.txt
+chatgpt_answers.txt
+answers_chatgpt.csv
